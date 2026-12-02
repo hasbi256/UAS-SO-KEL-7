@@ -1,0 +1,7 @@
+Setting up swapspace version 1, size = 4 GiB (4294963200 bytes)
+no label, UUID=ea5665a7-cf5f-412b-a670-4b2fd2d11e27
+NAME        TYPE SIZE USED PRIO
+/myswapfile file   4G   0B   -2
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       769Mi       2.8Gi        50Mi       424Mi       3.1Gi
+Swap:          4.0Gi          0B       4.0Gi

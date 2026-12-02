@@ -1,0 +1,79 @@
+### Wed Dec  2 20:51:31 WITA 2026  skenario=S3
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+6.18.40.1-microsoft-standard-WSL2
+nproc=4
+stress-ng, version 0.20.01 (gcc 15.2.0, x86_64 Linux 6.18.40.1-microsoft-standard-WSL2)
+60
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       772Mi       2.6Gi        50Mi       710Mi       3.1Gi
+Swap:             0B          0B          0B
+[wsl2]
+memory=4GB
+processors=4
+swap=0
+### Wed Dec  2 20:56:14 WITA 2026  skenario=S1
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+6.18.40.1-microsoft-standard-WSL2
+nproc=4
+stress-ng, version 0.20.01 (gcc 15.2.0, x86_64 Linux 6.18.40.1-microsoft-standard-WSL2)
+60
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       764Mi       3.0Gi        50Mi       251Mi       3.1Gi
+Swap:             0B          0B          0B
+[wsl2]
+memory=4GB
+processors=4
+swap=0
+### Wed Dec  2 20:57:58 WITA 2026  skenario=S3
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+6.18.40.1-microsoft-standard-WSL2
+nproc=4
+stress-ng, version 0.20.01 (gcc 15.2.0, x86_64 Linux 6.18.40.1-microsoft-standard-WSL2)
+60
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       749Mi       2.8Gi        50Mi       521Mi       3.1Gi
+Swap:             0B          0B          0B
+[wsl2]
+memory=4GB
+processors=4
+swap=0
+### Wed Dec  2 21:03:51 WITA 2026  skenario=S4
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+6.18.40.1-microsoft-standard-WSL2
+nproc=4
+stress-ng, version 0.20.01 (gcc 15.2.0, x86_64 Linux 6.18.40.1-microsoft-standard-WSL2)
+60
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       760Mi       2.7Gi        50Mi       601Mi       3.1Gi
+Swap:             0B          0B          0B
+[wsl2]
+memory=4GB
+processors=4
+swap=0
+### Wed Dec  2 21:08:54 WITA 2026  skenario=S5
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+6.18.40.1-microsoft-standard-WSL2
+nproc=4
+stress-ng, version 0.20.01 (gcc 15.2.0, x86_64 Linux 6.18.40.1-microsoft-standard-WSL2)
+60
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       767Mi       2.8Gi        50Mi       421Mi       3.1Gi
+Swap:             0B          0B          0B
+[wsl2]
+memory=4GB
+processors=4
+swap=0
+### Wed Dec  2 21:22:58 WITA 2026  skenario=S2
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+6.18.40.1-microsoft-standard-WSL2
+nproc=4
+stress-ng, version 0.20.01 (gcc 15.2.0, x86_64 Linux 6.18.40.1-microsoft-standard-WSL2)
+60
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       848Mi       522Mi        50Mi       2.7Gi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+NAME     TYPE      SIZE USED PRIO
+/dev/sdc partition   1G   0B   -2
+[wsl2]
+memory=4GB
+processors=4

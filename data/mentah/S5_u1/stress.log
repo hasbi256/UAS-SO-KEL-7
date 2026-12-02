@@ -1,0 +1,11 @@
+stress-ng: info:  [2725] setting to a 1 min run per stressor
+stress-ng: info:  [2725] dispatching hogs: 1 vm
+stress-ng: info:  [2726] vm: using 3.44GB per stressor instance (total 3.44GB of 2.81GB available memory)
+stress-ng: metrc: [2725] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [2725]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [2725] vm                14108     65.67      2.73     13.71       214.85         858.28
+stress-ng: info:  [2725] skipped: 0
+stress-ng: info:  [2725] passed: 1: vm (1)
+stress-ng: info:  [2725] failed: 0
+stress-ng: info:  [2725] metrics untrustworthy: 0
+stress-ng: info:  [2725] successful run completed in 1 min 5.67 secs

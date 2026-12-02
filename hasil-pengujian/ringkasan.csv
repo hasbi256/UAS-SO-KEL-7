@@ -1,0 +1,6 @@
+skenario,konfigurasi,n,oom_kill_run,swap_puncak_mb_mean,swap_puncak_mb_sd,swapout_halaman_mean,swapout_halaman_sd,major_fault_mean,major_fault_sd,bogo_ops_s_mean,bogo_ops_s_sd,cpu_rata_mean,cpu_rata_sd,iowait_rata_mean,iowait_rata_sd,probe_rata_ms_mean,probe_rata_ms_sd,probe_maks_ms_mean,probe_maks_ms_sd
+S1,Tanpa swap (0 GB),3,3,0.0,0.0,0,0.0,798.67,405.95,0.0,0.0,31.53,6.38,2.07,0.31,3.14,0.29,10.41,1.66
+S2,Swap bawaan WSL,3,0,718.78,14.0,909788.67,104754.0,264864.33,13565.16,76.47,132.44,10.86,1.19,20.67,0.53,1.75,0.11,12.79,4.89
+S3,Swap file 1 GB,3,1,936.54,126.83,1046255,75152.8,225921.67,19399.8,363.78,124.53,14.57,1.53,20.33,4.03,2.21,0.45,23.65,9.41
+S4,Swap file 2 GB,3,0,1199.12,22.31,1144419,91894.96,275188.67,9675.51,214.87,0.04,12.79,0.85,19.06,0.68,2.06,0.27,14.48,6.77
+S5,Swap file 4 GB,3,0,2141.46,33.0,1139216,24019.47,254244.67,5264.74,214.74,0.12,13.2,0.57,19.59,0.53,2.72,0.77,56.38,42.51

@@ -1,0 +1,12 @@
+stress-ng: info:  [1438] setting to a 1 min run per stressor
+stress-ng: info:  [1438] dispatching hogs: 1 vm
+stress-ng: info:  [1439] vm: using 3.44GB per stressor instance (total 3.44GB of 3.06GB available memory)
+stress-ng: warn:  [1439] vm: WARNING: finished prematurely after just 6.99 secs
+stress-ng: metrc: [1438] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [1438]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [1438] vm                    0      6.49      0.15      3.93         0.00           0.00
+stress-ng: info:  [1438] skipped: 0
+stress-ng: info:  [1438] passed: 1: vm (1)
+stress-ng: info:  [1438] failed: 0
+stress-ng: info:  [1438] metrics untrustworthy: 0
+stress-ng: info:  [1438] successful run completed in 6.50 secs

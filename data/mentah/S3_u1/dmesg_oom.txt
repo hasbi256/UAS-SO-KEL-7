@@ -1,0 +1,5 @@
+[ 1109.480453] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/wsl-user/distro-110/non-systemd,task=stress-ng-vm,pid=2122,uid=1000
+[ 1109.480507] Out of memory: Killed process 2122 (stress-ng-vm) total-vm:3659924kB, anon-rss:3320420kB, file-rss:36kB, shmem-rss:0kB, UID:1000 pgtables:6588kB oom_score_adj:1000
+[ 1214.834201] chronyd invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+[ 1214.834704] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/wsl-user/distro-110/non-systemd,task=stress-ng-vm,pid=2225,uid=1000
+[ 1214.834797] Out of memory: Killed process 2225 (stress-ng-vm) total-vm:3659924kB, anon-rss:2786356kB, file-rss:180kB, shmem-rss:0kB, UID:1000 pgtables:7156kB oom_score_adj:1000

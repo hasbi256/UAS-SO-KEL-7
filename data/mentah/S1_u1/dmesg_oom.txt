@@ -1,0 +1,3 @@
+[ 1054.264909] chronyd invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+[ 1054.265390] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/wsl-user/distro-110/non-systemd,task=stress-ng-vm,pid=1991,uid=1000
+[ 1054.265444] Out of memory: Killed process 1991 (stress-ng-vm) total-vm:3659924kB, anon-rss:3319268kB, file-rss:168kB, shmem-rss:0kB, UID:1000 pgtables:6584kB oom_score_adj:1000
